@@ -153,7 +153,7 @@ struct Boundaries {
 }
 
 impl Feature {
-    fn update(&self, from: &char, to: &char) -> () {
+    fn update(&self, _from: &char, _to: &char) -> () {
         // match shape {
         //     '|' => {}
         //     '-' => {}

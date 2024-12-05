@@ -2,8 +2,6 @@ mod brute_force;
 
 use std::vec;
 
-pub use brute_force::run as brute_force_run;
-
 pub fn run() -> u64 {
     let mut seeds = vec![
         Seed::new(0, 2276375722, 2276375722 + 160148132 - 1),

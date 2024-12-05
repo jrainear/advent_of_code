@@ -1,9 +1,9 @@
 pub fn run() -> usize {
-    let mut len = 140;
+    let len = 140;
     let mut galaxies = vec![];
     let mut empty_rows = vec![true; len];
     let mut empty_cols = vec![true; len];
-    let mut map = include_str!("day_eleven.txt")
+    let _map = include_str!("day_eleven.txt")
         .lines()
         .enumerate()
         .map(|(row, line)| {
